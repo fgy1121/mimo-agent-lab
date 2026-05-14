@@ -1,0 +1,12 @@
+[project]
+name = "mimo-agent-lab"
+version = "0.1.0"
+description = "A MiMo-powered multi-agent lab for coding, document QA, content generation, and workflow evaluation."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "方广元" }]
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

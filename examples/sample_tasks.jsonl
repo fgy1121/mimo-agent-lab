@@ -1,0 +1,5 @@
+{"agent":"code","task":"生成一个 FastAPI 登录接口，并加入参数校验和 pytest 测试。"}
+{"agent":"document","task":"总结一篇 5000 字技术文档，提取核心观点、行动项和 FAQ。"}
+{"agent":"content","task":"生成一篇介绍 MiMo Agent Lab 的中文技术博客。"}
+{"agent":"pm","task":"把“AI 文档助手”整理成 PRD，包括用户故事和验收标准。"}
+{"agent":"qa","task":"为“知识库问答”功能生成测试计划和边界条件。"}
